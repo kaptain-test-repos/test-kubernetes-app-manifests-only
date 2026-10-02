@@ -7,11 +7,10 @@ spec:
       stripRepositoryNamePrefix: test
     tokens:
       delimiterStyle: github-actions
-      allowBuiltinOverride: true
   main:
     externalImage:
-      name: kaptain-test-repos/test-kube-app-docker
-      tag: latest
+      name: kubernetes/kubernetes-app-docker-dockerfile
+      tag: "2.35"
     generators:
       workload:
         type: cronjob
